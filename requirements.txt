@@ -1,0 +1,5 @@
+roku-smarthome>=0.3.2
+aiortc>=1.9
+av>=12
+requests>=2.32
+Pillow>=10

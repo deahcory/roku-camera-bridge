@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cookies.json
+*.log
+*.jpg
+.venv/
